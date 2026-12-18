@@ -3,7 +3,7 @@ import { test, expect } from '@playwright/test';
 //Precondition: open the login page before every test 
 
 test.beforeEach(async ({ page }) => {
-  await page.goto('https://www.saucedemo.com/');
+  await page.goto('/');
 });
   
  test("locked in user check", async({page})=>{
